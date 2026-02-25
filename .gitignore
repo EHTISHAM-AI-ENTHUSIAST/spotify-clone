@@ -1,0 +1,11 @@
+﻿# IDE
+.vscode/
+.idea/
+*.suo
+
+# System
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
